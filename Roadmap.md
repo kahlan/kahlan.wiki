@@ -9,4 +9,4 @@ It'll allow to register several matchers using the same matcher name. For exampl
 
 # Not planned
 
-**1. Port [capybara](jnicklas/capybara) API to Kahlan (or a kahlan plugin)**
+**1. Port the [capybara](jnicklas/capybara) API to Kahlan (or a kahlan plugin)**
