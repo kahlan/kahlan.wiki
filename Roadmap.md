@@ -1,11 +1,7 @@
 Planned for 1.1.0
 
 * Adding a Layer patcher
-
-* Change the `Matcher::register($name, $class)` signature to `Matcher::register($name, $class, $for = null)`
-It'll allow to register several matchers using the same matcher name. For example with:
-`Matcher::register('toContain', 'my\matcher\ToContainNode', 'my\class\DomClass')`
-'my\matcher\ToContainNode' will be used instead of the default 'kahlan\matcher\ToContain' matcher if `$actual` is an instance of 'my\class\DomClass'
+* Change the `Matcher::register($name, $class)` signature to `Matcher::register($name, $class, $for = null)` It'll allow to register several matchers using the same matcher name. For example with: `Matcher::register('toContain', 'my\matcher\ToContainNode', 'my\class\DomClass')` `my\matcher\ToContainNode` will be used instead of the default `kahlan\matcher\ToContain` matcher if `$actual` is an instance of 'my\class\DomClass'
 
 
 Not planned
