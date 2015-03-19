@@ -12,4 +12,6 @@ It'll allow to register several matchers using the same matcher name. For exampl
 
 **1. Port the [capybara](jnicklas/capybara) API to Kahlan (or a kahlan plugin)**
 
-**2. Allows to built a complete code coverage from multiple incomplete runs (necessary for parallelization or acceptance testing)**
+**2. Allows to built a complete code coverage from multiple incomplete runs**
+
+Necessary for allowing parallelization or supporting acceptance testing.
