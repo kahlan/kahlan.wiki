@@ -4,9 +4,9 @@
 
 ~~It'll allow to register several matchers using the same matcher name. For example with: `Matcher::register('toContain', 'my\matcher\ToContainNode', 'my\class\DomClass')`, the `my\matcher\ToContainNode` matcher will be used instead of the default `kahlan\matcher\ToContain` if `$actual` is an instance of `my\class\DomClass`~~
 
-**2. Adding a TAP reporter.**
+~~**2. Adding a TAP reporter.**~~
 
-**3. Adding a JSON reporter.**
+~~**3. Adding a JSON reporter.**~~
 
 # Not planned yet
 
