@@ -1,3 +1,3 @@
 # Planned
 
-~~**1. Allow parallel specs execution.
+**1. Allow parallel specs execution.
